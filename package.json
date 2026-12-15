@@ -1,0 +1,21 @@
+{
+  "name": "tideline-3d",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "潮境 · 3D 海钓",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node checkmotion.mjs && node checklogic.mjs",
+    "build:qa": "node build.cjs --test",
+    "test:gesture": "npm run build:qa && node check.cjs 390 844 gestures --touch",
+    "test:effects": "npm run build:qa && node check.cjs 1120 720 effects",
+    "test:desktop": "npm run build && node check.cjs 1440 900 desktop --final",
+    "test:touch": "npm run build && node check.cjs 390 844 mobile --touch --final"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.12",
+    "playwright": "^1.63.0",
+    "three": "^0.180.0"
+  }
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN" data-type="software">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0a2636"><meta name="description" content="晨光、浅滩与落日。第一人称 3D 海钓游戏，挥竿探索三处钓场。">
+<meta name="site-kind" content="gaming"><meta name="page-type" content="software">
+<title>潮境 · TIDELINE | 3D 海钓</title>
+<style>/* inline */</style></head>
+<body>
+<main id="game">
+<canvas id="view" aria-label="第一人称三维海面，按住鼠标或空格蓄力，松开抛竿"></canvas>
+<div id="shade"></div>
+<div id="hud">
+ <div id="spot">
+  <button id="location" title="切换钓场" aria-label="切换钓场"><span id="mark"></span><b id="spotName">白礁湾</b><i data-icon="chevron"></i></button>
+  <div id="weather"></div><button class="glass" id="gesture" aria-label="体感抛竿" hidden></button>
+ </div>
+ <div id="compass" aria-hidden="true"><div id="strip"></div><b></b></div>
+ <nav aria-label="海钓菜单">
+  <button class="glass" id="book" aria-label="鱼获图鉴" title="鱼获图鉴 (J)"><i data-icon="book"></i><span>鱼获图鉴</span></button>
+  <button class="glass round" id="sound" aria-label="关闭声音" title="关闭声音 (M)"></button>
+  <button class="glass round" id="pause" aria-label="暂停与设置" title="暂停与设置 (Esc)"><i data-icon="pause"></i></button>
+ </nav>
+ <button class="glass" id="bait" title="选择鱼饵 (B)" aria-label="选择鱼饵">
+  <span id="lure"></span><span class="baitLabel"><small>当前鱼饵</small><b id="baitName"></b></span><i data-icon="swap"></i>
+ </button>
+ <button class="glass" id="cam" title="切换视角 (V)" hidden></button>
+ <button id="sonar" title="查看探鱼器用法" aria-label="探鱼器说明"><canvas width="384" height="384" id="scope"></canvas></button>
+ <div id="floatTag"></div>
+ <div id="alert"></div>
+ <div id="lower">
+  <div id="gauge"><div id="gaugeLabels"></div><div id="track"><div id="bar"></div><div id="zones"></div><b id="pin"></b></div></div>
+  <button id="action"></button>
+  <div id="hint"></div>
+ </div>
+ <div id="message" role="status" aria-live="polite"></div>
+</div>
+<section id="overlay" hidden>
+ <div class="card" role="dialog" aria-modal="true" aria-labelledby="panelTitle" tabindex="-1">
+  <button id="exit" class="round" aria-label="关闭"><i data-icon="x"></i></button>
+  <div id="content"></div>
+ </div>
+</section>
+<section id="prize" hidden>
+ <div class="prizeTitle"><div id="quality"></div><h1 id="fishName"></h1><p id="latin"></p></div>
+ <div id="spin" title="左右拖动查看鱼获"></div>
+ <div class="prizeBottom">
+  <div id="measurements"></div>
+  <div id="record"></div>
+  <button class="gold" id="returnFish"></button>
+ </div>
+</section>
+<div id="transition"></div>
+<div id="boot"><div id="bootIcon"></div><h1>潮境</h1><p>T I D E L I N E</p><small id="loading">正在准备钓具…</small></div>
+</main>
+<script>/* bundle */</script>
+</body>
+</html>
