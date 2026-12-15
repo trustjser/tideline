@@ -6,6 +6,7 @@
   "description": "潮境 · 3D 海钓",
   "scripts": {
     "build": "node build.cjs",
+    "build:dist": "node build.cjs --split",
     "test": "node checkmotion.mjs && node checklogic.mjs",
     "build:qa": "node build.cjs --test",
     "test:gesture": "npm run build:qa && node check.cjs 390 844 gestures --touch",
